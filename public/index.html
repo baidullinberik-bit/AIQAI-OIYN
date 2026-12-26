@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>🎤 АЙҚАЙ ОЙЫН</title><link rel="stylesheet" href="/style.css">
+</head>
+<body class="tv-body">
+  <header class="topbar">
+    <div class="brand">🎤 АЙҚАЙ ОЙЫН</div>
+    <div class="top-stats"><span>ҚАТЫСУШЫЛАР: <b id="player-count">0</b></span><span id="timer">02:00</span></div>
+  </header>
+
+  <main id="lobby-screen" class="lobby-screen">
+    <section class="lobby-card">
+      <div class="qr-wrap"><img id="qr-image" alt="Қатысу QR коды"><p>ҚАТЫСУ ҮШІН QR КОДТЫ СКАНЕРЛЕҢІЗ</p></div>
+      <div class="lobby-center">
+        <div class="eyebrow">КІМ ЕҢ ҚАТТЫ ЖӘНЕ ҰЗАҚ АЙҚАЙЛАЙДЫ?</div>
+        <h1>АЙҚАЙ ОЙЫН</h1>
+        <p class="subline">ДАУЫСЫҢДЫ КӨРСЕТ! ЖЕҢІМПАЗ БОЛ!</p>
+        <div class="joined-count">Қосылған ойыншылар: <strong id="lobby-count">0</strong></div>
+        <button id="start-button" class="start-button" disabled>▶ ОЙЫНДЫ БАСТАУ</button>
+        <small>Ойын басталғанда микрофонға рұқсат беріңіз.</small>
+      </div>
+    </section>
+  </main>
+
+  <main id="game-screen" class="game-layout hidden">
+    <section class="top-ten-panel">
+      <h2>🏆 ҮЗДІК 10 ОЙЫНШЫ</h2>
+      <div class="table-head"><span>ОРЫН / ОЙЫНШЫ</span><span>ДЫБЫС ДЕҢГЕЙІ</span><span>ҮЗДІКСІЗ</span></div>
+      <div id="top-ten" class="top-ten"></div>
+    </section>
+    <aside class="ranking-panel">
+      <h2>ТОЛЫҚ РЕЙТИНГ</h2><p class="muted">БАРЛЫҚ ҚАТЫСУШЫЛАР</p>
+      <div class="ranking-head"><span>№</span><span>Ойыншы</span><span>Ұпай</span></div>
+      <div id="full-ranking" class="full-ranking"></div>
+    </aside>
+  </main>
+
+  <main id="result-screen" class="result-screen hidden">
+    <h1>🏆 ЖЕҢІМПАЗДАР</h1><p>АЙҚАЙ ОЙЫННЫҢ ҮЗДІКТЕРІ</p>
+    <div id="podium" class="podium"></div>
+    <button id="new-round" class="start-button">ЖАҢА ОЙЫН</button>
+  </main>
+  <script src="/socket.io/socket.io.js"></script><script src="/tv.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>АЙҚАЙ ОЙЫН — Қатысу</title><link rel="stylesheet" href="/style.css"></head>
+<body class="phone-body"><main class="phone-card">
+  <div class="brand">🎤 АЙҚАЙ ОЙЫН</div>
+  <section id="join-form">
+    <h1>Жарысқа қосыл!</h1><label>Есімің</label><input id="player-name" maxlength="20" placeholder="Есіміңді жаз">
+    <label>Кейіпкерді таңда</label>
+    <div class="avatars">
+      <button class="avatar selected" data-avatar="man">👨<span>Ер адам</span></button>
+      <button class="avatar" data-avatar="woman">👩<span>Әйел адам</span></button>
+      <button class="avatar" data-avatar="boy">👦<span>Ұл бала</span></button>
+      <button class="avatar" data-avatar="girl">👧<span>Қыз бала</span></button>
+    </div>
+    <button id="join-button" class="start-button">ОЙЫНҒА ҚОСЫЛУ</button><p id="join-message" class="message"></p>
+  </section>
+  <section id="waiting" class="hidden">
+    <div class="big-avatar" id="my-avatar">👨</div><h1 id="welcome-name">Қош келдің!</h1>
+    <p>Теледидардан ойынның басталуын күтіңіз.</p>
+    <button id="mic-button" class="start-button">🎤 МИКРОФОНДЫ ҚОСУ</button>
+    <p id="mic-status" class="message">Микрофон ойын басталғанда қолданылады.</p>
+    <div id="phone-meter" class="phone-meter"><div id="phone-meter-fill"></div></div>
+  </section>
+</main>
+<script src="/socket.io/socket.io.js"></script><script src="/join.js"></script></body></html>
